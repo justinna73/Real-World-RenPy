@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1360" height="824" viewBox="0 0 1360 824">
+  <defs>
+    <linearGradient id="band" x1="0" x2="1" y1="0" y2="0.6">
+      <stop stop-color="#541a40"/>
+      <stop offset="0.55" stop-color="#992440"/>
+      <stop offset="1" stop-color="#e44766"/>
+    </linearGradient>
+    <linearGradient id="paper" x1="0" x2="0.6" y1="0" y2="1">
+      <stop stop-color="#fffcf6"/>
+      <stop offset="1" stop-color="#fce6e1"/>
+    </linearGradient>
+    <linearGradient id="portrait" x1="0" x2="1" y1="0" y2="1">
+      <stop stop-color="#e2e9f8"/>
+      <stop offset="1" stop-color="#abc1df"/>
+    </linearGradient>
+  </defs>
+  <rect width="1360" height="824" rx="46" fill="#fffdfb"/>
+  <path d="M0 157h659v667H46Q0 824 0 778Z" fill="url(#paper)"/>
+  <path d="M0 46Q0 0 46 0h1268q46 0 46 46v111H0Z" fill="url(#band)"/>
+  <g fill="#fff8d3" opacity="0.09">
+    <path d="M445 0h220l152 157H597zM686 0h32l152 157h-32zM743 0h32l152 157h-32z"/>
+    <path d="M982 0h102L930 157H828zM1106 0h48l-154 157h-48zM1176 0h17l-154 157h-17z"/>
+  </g>
+  <g transform="translate(55 27)">
+    <path fill="#ffdfad" d="M50 0c13 9 28 14 47 16v29q0 34-47 57Q3 79 3 45V16C22 14 37 9 50 0Z"/>
+    <path fill="#782342" d="M50 7c11 7 27 12 41 14v24q0 30-41 50Q9 75 9 45V21C23 19 39 14 50 7Z"/>
+    <path fill="#ffe5b9" d="M50 17l4 10 11 1-9 7 3 11-9-6-9 6 3-11-9-7 11-1z"/>
+    <path fill="#fff8ea" d="M20 42q16 0 28 11v24Q36 66 20 66zm60 0Q64 42 52 53v24q12-11 28-11z"/>
+  </g>
+  <rect x="49" y="211" width="260" height="382" fill="#fff" stroke="#e5d2cd" stroke-width="2"/>
+  <rect x="57" y="219" width="244" height="366" fill="url(#portrait)"/>
+  <path fill="#fff" opacity=".25" d="M57 219h166L57 385zM233 219h16L57 411v-16z"/>
+  <path fill="#ffd0c7" opacity=".48" d="M0 681c275 181 438-32 659-22v33C401 669 253 930 0 701z"/>
+  <path stroke="#edc4c0" stroke-width="2" fill="none" d="M0 717q150 130 330 26t329-83M0 705q150 130 330 26t329-83"/>
+  <path stroke="#e9d5d9" stroke-width="2" d="M659 157v667M344 340h260M713 397h591M713 585h591"/>
+  <rect x="52" y="651" width="554" height="118" rx="18" fill="#fff" opacity=".9"/>
+  <path stroke="#56314b" stroke-width="58" stroke-dasharray="3 5 6 4 1 4 8 3 7 7 1 4 2 3 5 3 3 4 2 6 4 3 7 3 3 3 2 4 1 6 1 4" d="M79 708H373"/>
+</svg>

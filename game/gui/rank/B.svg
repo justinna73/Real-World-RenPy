@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128">
+  <title>B</title>
+  <defs>
+    <linearGradient id="metal" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#8ae2c1"/><stop offset=".43" stop-color="#49c79f"/>
+      <stop offset=".46" stop-color="#3fb88e"/><stop offset="1" stop-color="#63d2b3"/>
+    </linearGradient>
+  </defs>
+  <g fill-rule="evenodd" stroke-linejoin="round">
+    <path transform="translate(0,5)" d="M26 15H69Q103 15 103 42Q103 56 89 61Q108 66 108 85Q108 112 73 112H26ZM51 35V53H68Q78 53 78 44Q78 35 68 35ZM51 72V92H70Q82 92 82 82Q82 72 70 72Z" stroke="#256453" stroke-width="7" fill="#2b8879"/>
+    <path d="M26 15H69Q103 15 103 42Q103 56 89 61Q108 66 108 85Q108 112 73 112H26ZM51 35V53H68Q78 53 78 44Q78 35 68 35ZM51 72V92H70Q82 92 82 82Q82 72 70 72Z" stroke="#256453" stroke-width="7" fill="url(#metal)"/>
+  </g>
+</svg>

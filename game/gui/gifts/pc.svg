@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="280" height="280" viewBox="0 0 280 280">
+  <title>게이밍 PC</title>
+  <ellipse cx="140" cy="239" rx="110" ry="12" fill="#c7c4e0"/>
+  <g stroke="#313a60" stroke-width="6" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M44 59l74-30 118 16v173l-69 21-123-19z" fill="#808cc8"/>
+    <path d="M44 59l74-30 118 16-69 31z" fill="#dfdaff"/>
+    <path d="M167 76l69-31v173l-69 21z" fill="#52618f"/>
+    <path d="M57 76l96 13v111l-96-13z" fill="#2b3659"/>
+    <path d="M68 83l18 3 58 68v21zM103 90l12 2 29 33v14z" fill="#49547b" stroke="none"/>
+    <circle cx="90" cy="119" r="23" fill="#6be4ea" stroke-width="4"/>
+    <circle cx="90" cy="119" r="13" fill="#49547b" stroke-width="4"/>
+    <path d="M126 104v35m12-34v35" stroke="#ff90bd" stroke-width="6"/>
+    <path d="M65 151l73 11v17l-73-10z" fill="#d4b6ff" stroke-width="3"/>
+    <path d="M182 84l38-16" stroke="#93fff0" stroke-width="6"/>
+    <ellipse cx="201" cy="122" rx="24" ry="27" fill="#8ce7f6" stroke-width="4"/>
+    <ellipse cx="201" cy="122" rx="12" ry="14" fill="#865edd" stroke-width="4"/>
+    <ellipse cx="201" cy="181" rx="24" ry="27" fill="#f9a1d9" stroke-width="4"/>
+    <ellipse cx="201" cy="181" rx="12" ry="14" fill="#585ba5" stroke-width="4"/>
+    <path d="M63 206l16 2" stroke="#abdfff" stroke-width="5"/>
+    <path d="M46 18l5 15 15 5-15 5-5 15-5-15-15-5 15-5zM245 197l4 12 12 4-12 4-4 12-4-12-12-4 12-4z" fill="#f8a638" stroke="none"/>
+  </g>
+</svg>

@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="280" height="280" viewBox="0 0 280 280">
+  <title>단편 소설집</title>
+  <ellipse cx="140" cy="238" rx="111" ry="12" fill="#e4bdc7"/>
+  <g stroke="#683346" stroke-width="6" stroke-linejoin="round" stroke-linecap="round">
+    <path fill="#e05469" d="M18 64Q74 40 140 71Q207 40 262 64V226Q195 202 140 236Q81 202 18 226Z"/>
+    <path fill="#fff4d7" d="M30 47Q83 28 140 58Q197 28 250 47V203Q193 188 140 220Q86 188 30 203Z"/>
+    <path d="M140 58V220" stroke-width="5"/>
+    <path d="M113 77Q83 60 53 72M113 105Q83 88 53 100M113 132Q83 115 53 127M96 151Q75 144 53 153M225 144Q196 139 164 152M204 167L166 175" stroke="#c58372" stroke-width="7" fill="none"/>
+    <path d="M188 43V112L206 98L225 109V41Z" fill="#ff687b"/>
+    <path d="M207 53V77" stroke="#ffbdba" stroke-width="6"/>
+    <path d="M116 12L121 24L135 28L121 34L116 47L112 34L98 28L111 24Z" stroke="none" fill="#ef9e44"/>
+  </g>
+</svg>

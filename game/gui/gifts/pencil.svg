@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="280" height="280" viewBox="0 0 280 280">
+  <title>샤프</title>
+  <ellipse cx="140" cy="244" rx="106" ry="12" fill="#d9cee1"/>
+  <g stroke="#413761" stroke-width="6" stroke-linejoin="round" stroke-linecap="round">
+    <g transform="rotate(41 140 140)">
+    <rect x="126" y="3" width="28" height="38" rx="6" fill="#fac7cb"/>
+    <rect x="112" y="26" width="56" height="185" rx="13" fill="#8d81ff"/>
+    <path d="M148 33V203" stroke="#c5c1ff" stroke-width="9"/>
+    <path fill="#fffbee" d="M114 46H173Q186 46 186 61V116Q186 128 175 128H169V65H114Z"/>
+    <rect x="108" y="151" width="64" height="63" rx="9" fill="#ffd565"/>
+    <path stroke="#aa6649" d="M120 167H160M120 181H160M120 196H160" stroke-width="5"/>
+    <path d="M115 214H165L148 250H132Z" fill="#daebf7"/>
+    <path d="M140 250V270" stroke-width="9"/>
+    </g>
+    <path d="M31 231L22 231M108 238H190" stroke="#796393" stroke-width="4"/>
+    <path stroke="none" fill="#ffad32" d="M66 50L73 71L92 77L73 83L66 105L60 83L39 77L60 71Z"/>
+    <circle cx="90" cy="37" r="7" fill="#fe8d94" stroke="none"/>
+  </g>
+</svg>

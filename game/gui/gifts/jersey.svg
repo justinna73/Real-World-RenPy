@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="280" height="280" viewBox="0 0 280 280">
+  <title>팀 유니폼</title>
+  <ellipse cx="140" cy="239" rx="110" ry="12" fill="#bacede"/>
+  <g stroke="#293e5d" stroke-width="6" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M100 40q40-14 80 0l47 21 38 67-43 23-20-29v108H78V122l-20 29-43-23 38-67z" fill="#50a3cf"/>
+    <path d="M100 40q40-14 80 0-4 37-40 46-36-9-40-46z" fill="#fff5db"/>
+    <path d="M115 38q25-8 50 0-3 17-25 27-22-10-25-27z" fill="#475c83" stroke-width="4"/>
+    <path d="M78 122q10-32-25-61l47-21q4 37 40 46 36-9 40-46l47 21q-35 29-25 61v108H78z" fill="#78d9e3"/>
+    <path d="M91 50l14-6q5 28 35 38 30-10 35-38l14 6q-11 38-49 52-38-14-49-52z" fill="#eefcfe" stroke="none"/>
+    <path d="M26 108l43 24-11 19-43-23zm228 0-43 24 11 19 43-23z" fill="#ff9c79"/>
+    <path d="M79 209h122v15H79z" fill="#4387c8" stroke="none"/>
+    <path d="M140 112l12 23 27 5-20 19 5 27-24-13-24 13 5-27-20-19 27-5z" fill="#fff2bc" stroke-width="5"/>
+    <path d="M91 125v54" stroke="#c5f8f9" stroke-width="8"/>
+    <path d="M210 15l5 14 15 5-15 5-5 15-5-15-15-5 15-5z" fill="#ffbd4b" stroke="none"/>
+  </g>
+</svg>

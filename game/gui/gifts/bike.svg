@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="280" height="280" viewBox="0 0 280 280">
+  <title>자전거</title>
+  <ellipse cx="140" cy="238" rx="120" ry="12" fill="#b6dcd2"/>
+  <g stroke="#294051" stroke-width="6" stroke-linejoin="round" stroke-linecap="round">
+    <circle cx="67" cy="174" r="51" stroke-width="13" fill="#fff8de"/>
+    <circle cx="213" cy="174" r="51" stroke-width="13" fill="#fff8de"/>
+    <g stroke="#b1cdd4" stroke-width="4">
+    <path d="M23 174H111M67 130V218M37 144L97 204M97 144L37 204M169 174H257M213 130V218M183 144L243 204M243 144L183 204"/>
+    </g>
+    <path d="M128 175L101 89M130 175L182 105L108 110L67 174L130 175M213 174L173 77L207 64" fill="none" stroke-width="18"/>
+    <path d="M128 175L101 89M130 175L182 105L108 110L67 174L130 175M213 174L173 77L207 64" fill="none" stroke="#3fd0b1" stroke-width="8"/>
+    <path d="M80 74H126L123 86Q82 104 77 88Z" fill="#fa807a"/>
+    <path d="M202 66L227 60Q244 56 241 72Q238 80 226 80" stroke-width="11" fill="none"/>
+    <circle cx="129" cy="175" r="16" fill="#fbc14c"/>
+    <path d="M130 176L142 200H157" fill="none" stroke-width="7"/>
+    <circle cx="67" cy="174" r="7" fill="#294051" stroke="none"/>
+    <circle cx="213" cy="174" r="7" fill="#294051" stroke="none"/>
+    <path d="M134 20L140 37L157 42L140 48L134 65L129 48L111 42L129 37Z" fill="#ffb432" stroke="none"/>
+  </g>
+</svg>

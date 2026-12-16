@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="356" height="460" viewBox="0 0 356 460">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#ffd6c7"/><stop offset="1" stop-color="#ff9c9b"/>
+    </linearGradient>
+    <linearGradient id="face" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#ff996c"/><stop offset="1" stop-color="#ff4462"/>
+    </linearGradient>
+  </defs>
+  <rect x="1" y="6" width="354" height="453" rx="37" fill="#ff9c9b"/>
+  <rect x="1" y="1" width="354" height="450" rx="37" fill="#fffaf8" stroke="#ff9c9b" stroke-width="2"/>
+  <path d="M3 39Q3 3 39 3H317Q353 3 353 39V211Q178 260 3 211Z" fill="url(#sky)"/>
+  <circle cx="178" cy="117" r="107" fill="#fff" opacity=".29"/>
+  <path fill="#fff" d="M53 69Q54 90 75 91Q54 93 53 114Q51 93 31 91Q51 90 53 69ZM300 123Q304 140 320 143Q304 145 300 164Q297 145 280 143Q297 141 300 123ZM87 155L90 166L101 169L90 172L87 183L83 172L73 169L83 166Z"/>
+  <circle cx="285" cy="63" r="7" fill="#fff8e0"/><circle cx="34" cy="173" r="5" fill="#fff8e0"/>
+  <g transform="translate(0,4)" stroke-linejoin="round" stroke-linecap="round" stroke="#762a48" fill="#762a48">
+    <ellipse cx="178" cy="205" rx="79" ry="12" opacity=".14" stroke="none"/>
+    <circle cx="178" cy="114" r="84" fill="url(#face)" stroke-width="8"/>
+    <path d="M123 72Q132 56 163 48" fill="none" stroke="#fff" opacity=".7" stroke-width="9"/>
+
+    <ellipse cx="122" cy="132" rx="14" ry="8" fill="#ff9575" opacity=".8" stroke="none"/>
+    <ellipse cx="234" cy="132" rx="14" ry="8" fill="#ff9575" opacity=".8" stroke="none"/>
+    <g>
+      <path d="M122 88L157 104M199 104L234 88" stroke-width="11"/>
+      <ellipse cx="144" cy="109" rx="8" ry="12"/><ellipse cx="212" cy="109" rx="8" ry="12"/>
+      <path d="M153 152Q178 132 203 152" fill="none" stroke-width="10"/>
+      <path d="M209 58Q218 60 218 50M225 49Q223 60 234 61M225 74Q223 65 234 67M218 74Q219 64 209 67" stroke="#fff4d1" stroke-width="4" fill="none"/>
+    </g>
+  </g>
+  <rect x="24" y="376" width="308" height="60" rx="22" fill="#ffd6c7"/>
+</svg>

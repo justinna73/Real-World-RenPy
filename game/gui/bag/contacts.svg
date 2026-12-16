@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="284" height="336" viewBox="0 0 284 336">
+  <title>친구 수첩</title>
+  <rect x="2" y="10" width="280" height="325" rx="35" fill="#d3bbf2"/>
+  <rect x="2" y="2" width="280" height="326" rx="35" fill="#f0e7ff" stroke="#d3bbf2" stroke-width="3"/>
+  <circle cx="141" cy="138" r="109" fill="#fff" opacity=".6"/>
+  <ellipse cx="146" cy="236" rx="82" ry="11" fill="#d3bbf2"/>
+  <path d="M43 39L47 53L60 57L47 62L43 75L39 62L26 57L39 53ZM238 185L244 198L256 203L244 207L238 220L234 207L220 203L234 198Z" fill="#a38ad9"/>
+  <circle cx="232" cy="41" r="7" fill="#fff"/>
+  <g stroke="#47345f" stroke-width="6" stroke-linejoin="round" stroke-linecap="round">
+    <g transform="rotate(7 133 132)">
+    <rect x="53" y="51" width="174" height="187" rx="19" fill="#8564c0"/>
+    <rect x="54" y="41" width="168" height="186" rx="20" fill="#fff6db"/>
+    <rect x="50" y="32" width="170" height="181" rx="19" fill="#b799f0"/>
+    <path d="M221 64H233Q242 64 242 74V98H221Z" fill="#ff8d96" stroke-width="4"/>
+    <path d="M221 101H233Q242 101 242 112V136H221Z" fill="#ffcf5b" stroke-width="4"/>
+    <path d="M221 139H233Q242 139 242 150V174H221Z" fill="#7bdcc0" stroke-width="4"/>
+    <path d="M36 69H62M36 106H62M36 144H62M36 181H62" stroke-width="15"/>
+    <path d="M36 69H62M36 106H62M36 144H62M36 181H62" stroke="#fff7ed" stroke-width="6"/>
+    <circle cx="163" cy="104" r="24" fill="#7ce2c7"/>
+    <path d="M128 161Q128 130 163 130Q197 130 197 161Z" fill="#7ce2c7"/>
+    <path d="M84 174Q84 132 125 132Q167 132 167 174Z" fill="#ffcf66"/>
+    <circle cx="125" cy="104" r="28" fill="#ffdf93"/>
+    </g>
+  </g>
+</svg>

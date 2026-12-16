@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="280" height="280" viewBox="0 0 280 280">
+  <title>헤드폰</title>
+  <ellipse cx="140" cy="248" rx="103" ry="12" fill="#d4bddc"/>
+  <g stroke="#49335c" stroke-width="6" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M36 174V118A104 96 0 0 1 244 118V174H217V116A77 71 0 0 0 63 116V174Z" fill="#bd8eec"/>
+    <path d="M73 72Q134 4 205 72" stroke="#49335c" stroke-width="33" fill="none"/>
+    <path d="M73 72Q134 4 205 72" stroke="#ff7794" stroke-width="22" fill="none"/>
+    <path d="M83 62Q112 40 138 41" stroke="#ffc4c8" stroke-width="7" fill="none"/>
+    <g transform="rotate(-12 57 185)">
+    <rect x="16" y="142" width="66" height="83" rx="29" fill="#ffc659"/>
+    <rect x="53" y="126" width="44" height="114" rx="19" fill="#9177ce"/>
+    <path d="M70 151V212" stroke="#dbbcff" stroke-width="8"/>
+    </g>
+    <g transform="rotate(12 223 185)">
+    <rect x="198" y="142" width="66" height="83" rx="29" fill="#ffc659"/>
+    <rect x="183" y="126" width="44" height="114" rx="19" fill="#9177ce"/>
+    <path d="M207 151V212" stroke="#dbbcff" stroke-width="8"/>
+    </g>
+    <path d="M126 178V123L171 111V162" stroke="#db527f" stroke-width="10" fill="none"/>
+    <g stroke="none" fill="#db527f">
+    <ellipse cx="114" cy="179" rx="17" ry="13"/><ellipse cx="159" cy="163" rx="17" ry="13"/>
+    </g>
+  </g>
+</svg>

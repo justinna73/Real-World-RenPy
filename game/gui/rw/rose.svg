@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="160" height="120" viewBox="0 0 160 120">
+  <defs>
+    <radialGradient id="bloom">
+      <stop offset="0" stop-color="#ff427d" stop-opacity="0.36"/>
+      <stop offset=".28" stop-color="#ff427d" stop-opacity="0.30"/>
+      <stop offset=".58" stop-color="#ff427d" stop-opacity="0.14"/>
+      <stop offset=".84" stop-color="#ff427d" stop-opacity="0.03"/>
+      <stop offset="1" stop-color="#ff427d" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <ellipse cx="80" cy="60" rx="80" ry="60" fill="url(#bloom)"/>
+</svg>

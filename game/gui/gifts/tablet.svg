@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="280" height="280" viewBox="0 0 280 280">
+  <title>학습용 태블릿</title>
+  <ellipse cx="140" cy="239" rx="110" ry="12" fill="#b4d9d5"/>
+  <g stroke="#35465f" stroke-width="6" stroke-linejoin="round" stroke-linecap="round">
+    <g transform="rotate(-8 130 136)">
+    <rect x="39" y="27" width="175" height="210" rx="20" fill="#8188b2"/>
+    <rect x="39" y="19" width="175" height="210" rx="20" fill="#a5badb"/>
+    <rect x="50" y="30" width="153" height="188" rx="11" fill="#fdf6dd" stroke-width="4"/>
+    <path fill="#8de1d2" d="M52 66V42q0-10 10-10h129q10 0 10 10v24z" stroke="none"/>
+    <path d="M66 49h8m13 0h8m13 0h8" stroke="#fff" stroke-width="8"/>
+    <path d="M67 93l7 8 13-17m-20 43 7 8 13-16m-20 41 7 8 13-16" fill="none" stroke="#37aa95" stroke-width="7"/>
+    <path d="M104 95h72m-72 34h51m-51 33h59M66 194h74" stroke="#9d9cc9" stroke-width="7"/>
+    </g>
+    <path d="M187 208l45-133q8-17 23-8 10 7 4 20l-48 129-24 19z" fill="#ffcb74"/>
+    <path d="M187 208l24 8-24 19z" fill="#fff8de" stroke-width="4"/>
+    <path d="M230 84l26 10m-30 2 25 9" stroke-width="4"/>
+    <path d="M202 190l25-78" stroke="#fff4d1" stroke-width="5"/>
+    <path d="M224 21l5 13 14 5-14 5-5 14-5-14-13-5 13-5z" fill="#ec7886" stroke="none"/>
+  </g>
+</svg>

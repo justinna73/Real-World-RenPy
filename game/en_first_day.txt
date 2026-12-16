@@ -1,0 +1,111 @@
+@living
+!일상
+N My first morning alone in Seoul. The keypad on the front door wakes me before my alarm does.
+!공포
+N One, two, three. Wrong fourth digit. A long silence. Whoever it is starts over.
+P ...Hello?
++초인종
+N The doorbell rings. On the intercom screen there's a very familiar bald spot.
+P Dad? I thought you went back to Jecheon yesterday.
+Mdad I did. Open up, will you? I've got my hands full.
++열기
+!개그
+N Dad scoots in on a rolling chair, a tub of rolled omelet balanced in each hand.
+P You drove all this way for a chair? Who's minding the shop?
+Mdad Mom's got the morning. I was nearly home when I figured out what kept rolling around in the back.
+P Well, I'm not coming home until I've finished all this. You hear me?
+Mdad See you Friday, then. Let me get a good look at you. That uniform really suits you, son.
+!피아노
+N Dad ruffles my hair on his way out. I change the door code to the one he knows.
+D My parents run an optical shop in Jecheon. When I wanted to switch tutors, they asked about the teacher before they asked about the fee.
+N Before graduation, Mom brought up Seoul. I'd live in their empty studio near Auntie's place and give studying a real shot for three years.
+P If you're going to study, you can study anywhere.
+N I thought that was a pretty good comeback. Then Mom asked me when and where I was planning to start.
+D Back home I chipped a tooth tripping over a doorstep. For years I was Doorstep. Who would I be somewhere nobody knew me?
+!일상
+N I sit in my new chair and eat three slices of omelet. I put the lid back on. Then I take it off and eat one more.
+P ...Might be home by Wednesday.
+N My pajamas are on the floor. They'll still be there when I get back. I say a quiet goodbye to the empty room.
+@alley
+!활기
+N Auntie said to turn right by the red roof at the end of Hydrangea Lane. All three buildings have red roofs.
+N I follow a kid in Haneul High sweats for two blocks. He stops to scoop up after his dog. They're out for a walk.
+P Lucky you. I bet you know the whole way home.
+N The dog wags its tail. My first proper hello in Seoul.
+@school
+!긴장
+N Haneul High at last. 8:27. Three minutes to make it up three flights. I can do that, right?
++놀람
+0:놀람 Hey! You can't go in like that!
+N I freeze with one foot in the air. A girl with long black hair runs up and grabs a blue cord trailing from my bag.
+!개그
+0:장난 Did you drag this all the way from home? I was starting to think I'd missed a new trend in bag charms.
+N It's the long shoehorn from Dad's shop. Its loop must've caught on the buckle when I set my bag down by the door.
+P Starting to think? How long have you been watching?
+0:미소 Since the dry cleaner's. You were busy talking to a dog.
+N Her red eyes meet mine. She's trying so hard not to laugh. It takes two of us to zip the shoehorn into my bag.
+P Thanks. Aren't we late, though? I don't even know where my classroom is.
+0:기본 First years start at nine. You didn't read the text, did you? You had me running too.
+0:기쁨 That shoehorn was really giving it everything!
+!일상
+0:미소 I'm Jiwoo Seo. First year, Class 3. You?
+P Oh, same class. I'm $. No nicknames. Seriously.
+0:장난 Good thing I caught you. You were about two steps away from being Shoehorn.
+N Is that better than Doorstep? While I consider it, Jiwoo leads the way upstairs.
+@classroom
+N Jiwoo says she needs a desk partner to block the glare. She steers me into the window seat and claims the one beside it.
++발견
+0:미소 Hey, are you into games too? That sticker on your notebook. You get one for finishing all the weekly quests.
+P You can tell from that little scrap? What do you play?
+0:기쁨 OX Watch! I took a break for a bit. I'm getting back into it.
+P Really? Me too. Been playing since Season 3, actually.
++당황
+0:놀람 Oh, come on! I only started with OX Watch 2. How old were you back then?
+P Season 3 of the second game! So you're the veteran here. My apologies, ma'am.
+0:장난 You can stop bowing. My rank's probably way lower. What role do you play?
+P Tank. My friends always send me out front to get hit. I wouldn't mind a nice quiet game in the back for once.
+0:화남 You're saying that to a support player? Yesterday a guy on my team ran behind a wall and called for heals NINE times!
+!활기
+N Jiwoo sketches a winding road in my notebook. It's the first stretch of road I've recognized since I got to Seoul.
+0:기본 Last stretch. Remember the stairs on the left? How would you get in?
+P I'd wait here for now. My support's busy drawing in my notebook.
++종
+!일상
+N After the entrance ceremony, we draw real maps in Korean class. Listen to your partner's directions, sketch the route and guess the destination.
+0:기본 I'll go first. Start where you put away the shoehorn this morning.
+P A little quieter, please. The whole class can hear you.
+0:장난 Fine. From where you put away your very long pencil case, cross twice. Take the alley by the hardware store and go past the old rice cake shop...
+P I moved here yesterday. How am I supposed to know where there used to be a rice cake shop?
+N Jiwoo tries to point out the way. Her coat catches on the chair. Thump! Down she goes. A tangerine rolls out of her pocket.
++당황
+0:놀람 I'm fine! Catch that, though! We'll never get it out from under the teacher's desk!
+N I stop it with my slipper. Jiwoo peeks up from under the desk.
+0:슬픔 ...Even my ears are red, aren't they?
+P A little. Still less embarrassing than what you saw this morning. Let's each forget one thing, okay?
+0:미소 Deal. Can I remember the part where you saved my tangerine?
+!피아노
+N The answer was Sunset Lookout. On my map, that's a flower bed behind the cafeteria. My turn.
+P Three steps right from the elevator. Done. I came up from Jecheon on my own. My apartment's the only place I know.
+0:기본 Let's do your place in Jecheon, then. How do I get there from the station?
+N Jiwoo draws train tracks along the edge of the worksheet. I draw the crosswalk I always took outside Jecheon Station.
+P Straight on till you see a shop with big glasses on the glass door. Stairs inside. I could climb them in the dark.
+0:미소 And your place is at the top?
+P Yeah. Last step's a little high. When I was little I'd sit there reading comics till Dad closed up.
+N Jiwoo blows away a few eraser crumbs and draws a little staircase. On the top step there's a kid with a book on his knees.
+D I figured I'd miss Mom's cooking and the kids on my street. But if I had one hour back in Jecheon, I'd spend it sitting right there.
+!활기
++종
+N After the last bell Jiwoo hands me half a tangerine and a neatly folded sheet of paper.
+N On one side, the steps above the optical shop. On the other, three red roofs in Seoul. The middle roof has a mustache.
+0:장난 There's a barbershop under that one. Keep it on your left on the way home. You can fill in the rest as you go.
+P So that's what you were writing so diligently in math?
+0:미소 Which is why you're helping me catch up tomorrow. Oh, do you use RINE? Can I check if you found the barbershop tonight?
+N Jiwoo scans my RINE code. A cat with a tangerine peel on its head pops up in my contacts.
+P Does my support clock out when I get home? Or do you want to play a match sometime?
+0:기쁨 I was wondering when you'd ask! You said you live alone, right? Eat something besides that tangerine for dinner.
+P Don't worry. Fridge full of rolled omelet. Enough to last till Friday.
+0:장난 I'll check on Wednesday to see if you've finished it.
+!피아노
+N Jiwoo runs down the stairs. I keep turning the map over in my hands. How did she know about Wednesday?
+D I was only going to learn one route home. I think I can take the long way today. I know who to ask if I get lost.
+P Plenty of daylight left. Where should I go first?

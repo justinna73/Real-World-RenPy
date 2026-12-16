@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="280" height="280" viewBox="0 0 280 280">
+  <title>일렉 기타</title>
+  <ellipse cx="140" cy="239" rx="110" ry="12" fill="#dfbdca"/>
+  <g stroke="#58354f" stroke-width="6" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M74 128q12-33 52-35-11 17 6 25 14 7 30-3-4 15-18 25-8 8 3 17 18 18 12 45-12 45-74 41-52-3-60-46-8-35 22-50 19-3 27-19z" fill="#da4e6e"/>
+    <path d="M74 119q12-33 52-35-11 17 6 25 14 7 30-3-4 15-18 25-8 8 3 17 18 18 12 45-12 45-74 41-52-3-60-46-8-35 22-50 19-3 27-19z" fill="#fa7781"/>
+    <path d="M71 153q25-5 19-32 26-20 43 4-9 15 5 32 13 15 4 35-7 17-32 17 21-22-17-27-21-2-22-29z" fill="#fff6d3" stroke-width="4"/>
+    <path d="M87 147L193 41l23 21-108 105z" fill="#865467"/>
+    <path d="M111 129l16 16m-2-30 16 16m-2-30 16 16m-1-31 16 16m0-32 16 16m0-32 16 16" stroke="#e6b99e" stroke-width="4"/>
+    <path d="M194 41q12-15 43-15 16 0 15 14-1 11-14 14l-22 8z" fill="#ffce8d"/>
+    <path d="M208 31l-3-9m18 6-2-11m16 9 1-10" stroke-width="7"/>
+    <path d="M65 166l145-120M83 183L217 49" stroke="#fff4e6" stroke-width="2.7"/>
+    <path d="M60 165l23 23m-5-40 23 23" stroke-width="10"/>
+    <circle cx="123" cy="171" r="7" fill="#ffc65a" stroke-width="3"/>
+    <path d="M39 176q3-16 20-22" stroke="#ffd7be" stroke-width="7" fill="none"/>
+    <path d="M193 162v-42l38-9v41" stroke-width="7" fill="none"/>
+    <ellipse cx="184" cy="163" rx="11" ry="7" transform="rotate(-15 184 163)" fill="#8a78d6" stroke-width="4"/>
+    <ellipse cx="222" cy="152" rx="11" ry="7" transform="rotate(-15 222 152)" fill="#8a78d6" stroke-width="4"/>
+    <path fill="#f2af3a" stroke="none" d="M62 43l7 18 18 7-18 7-7 19-7-19-18-7 18-7z"/>
+  </g>
+</svg>

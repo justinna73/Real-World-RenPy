@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="280" height="280" viewBox="0 0 280 280">
+  <title>천체 망원경</title>
+  <ellipse cx="140" cy="250" rx="99" ry="12" fill="#c7c5e5"/>
+  <g stroke="#303054" stroke-width="6" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M134 133L68 243M138 139L138 247M146 133L214 243" stroke-width="17"/>
+    <path d="M134 133L68 243M138 139L138 247M146 133L214 243" stroke="#a88de6" stroke-width="6"/>
+    <circle cx="140" cy="134" r="23" fill="#ffd762"/>
+    <g transform="rotate(-26 143 101)">
+    <rect x="11" y="84" width="128" height="34" rx="8" fill="#6c84bd"/>
+    <rect x="12" y="77" width="22" height="48" rx="5" fill="#ffd464"/>
+    <rect x="62" y="69" width="137" height="64" rx="8" fill="#b3a2f3"/>
+    <path d="M100 68L227 55V147L100 134Z" fill="#7775e5"/>
+    <path d="M116 82L206 74" stroke="#c3ccff" stroke-width="10"/>
+    <ellipse cx="228" cy="101" rx="27" ry="46" fill="#ffd267"/>
+    <ellipse cx="232" cy="101" rx="15" ry="31" fill="#6cdbeb" stroke-width="4"/>
+    <path d="M232 82L229 100" stroke="#eefcf5" stroke-width="6"/>
+    </g>
+    <path d="M76 18L82 40L104 46L82 53L76 75L69 53L48 46L69 40ZM233 139L238 153L252 158L238 162L233 177L228 162L215 158L229 153Z" stroke="none" fill="#f5af31"/>
+    <circle cx="39" cy="87" r="7" fill="#a8aaf9" stroke="none"/>
+  </g>
+</svg>

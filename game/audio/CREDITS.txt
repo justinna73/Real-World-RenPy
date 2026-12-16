@@ -1,0 +1,56 @@
+Real World · 배경 음악과 효과음
+
+shop.wav는 선물 가게의 문종이고 discover.wav는 새 장소가 열릴 때의 효과음입니다.
+두 소리는 tools/make_cues.py로 이 게임을 위해 직접 합성했습니다.
+
+다음 음원은 OpenGameArt에서 제작자가 CC0 1.0으로 공개한 자료입니다.
+https://creativecommons.org/publicdomain/zero/1.0/
+게임에서는 파일 이름을 바꾸고 곡별 재생 음량을 조정했습니다.
+
+배경 음악
+
+title.ogg  | 피아노 · Forget Me Not (Looped) — Music by Kistol.
+https://opengameart.org/content/forget-me-not
+
+day.ogg  | 일상 · relax_background1 — joaquinton
+https://opengameart.org/content/relaxbackground1
+
+upbeat.ogg  | 활기 · Shine Blitz — zesona
+https://opengameart.org/content/shine-blitz
+
+comic.ogg  | 개그 · Wacky Wobblings — Fupi
+https://opengameart.org/content/wacky-wobblings
+
+horror.ogg  | 공포 · Creepy Ambient Loop (v2) — epb9000
+https://opengameart.org/content/creepy-ambient-loop
+
+suspense.ogg  | 긴장 · Unsolved Investigation — isaiah658
+https://opengameart.org/content/unsolved-investigation
+
+night.mp3  | 밤 · JRPG Piano — Joth
+https://opengameart.org/content/jrpg-piano
+
+효과음
+
+fluster.wav  | 당황 · Silly Sound Effects — EZduzziteh
+bloop.mp3를 WAV로 변환하고 음량을 높였습니다.
+https://opengameart.org/content/silly-sound-effects
+
+surprise.mp3  | 놀람 · A Slide Pop Sound — EZduzziteh
+https://opengameart.org/content/a-slide-pop-sound
+
+pop.wav  | 발견 · Pop sounds — EZduzziteh
+https://opengameart.org/content/pop-sounds-0
+
+bell.wav  | 종 · Bell dings/chimes — PWL
+https://opengameart.org/content/bell-dingschimes
+
+doorbell.wav  | 초인종 · Doorbell — frosty ham
+https://opengameart.org/content/doorbell
+
+latch.wav  | 열기 · Mechanical Sounds — BMacZero
+https://opengameart.org/content/mechanical-sounds
+
+Synthesized in this project
+boot.wav — tools/make_boot.py
+date_good.wav and date_bad.wav — tools/make_date_cues.py

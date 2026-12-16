@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="280" height="280" viewBox="0 0 280 280">
+  <title>엑X박스</title>
+  <ellipse cx="140" cy="239" rx="110" ry="12" fill="#b9d8d3"/>
+  <g stroke="#253349" stroke-width="6" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M56 49l85-24 67 22v155l-83 26-69-15z" fill="#495978"/>
+    <path d="M125 68l83-21v155l-83 26z" fill="#273d57"/>
+    <path d="M56 49l69 19 83-21-67-22z" fill="#7793a7"/>
+    <path d="M92 50l55-15m-37 19 56-15m-36 17 50-13" stroke="#324867" stroke-width="5"/>
+    <path d="M75 89v61m18-57v36" stroke-width="9"/>
+    <path d="M74 71l29 8" stroke="#8cf4cb" stroke-width="7"/>
+    <path d="M143 84l46-11m-46 26 46-11m-46 26 46-11m-46 26 46-11" stroke="#526987" stroke-width="5"/>
+    <circle cx="92" cy="191" r="6" fill="#b2f082" stroke="none"/>
+    <path d="M153 152q18-11 31-4h24q19-9 32 5 11 14 16 42 7 43-13 40-12-2-24-27h-48q-16 31-28 27-17-5-7-43 6-28 17-40z" fill="#abed9f"/>
+    <path d="M164 164v22m-11-11h22" stroke-width="8"/>
+    <circle cx="224" cy="165" r="6" fill="#fd926d" stroke-width="3"/>
+    <circle cx="237" cy="178" r="6" fill="#ecdc4d" stroke-width="3"/>
+    <circle cx="189" cy="188" r="9" fill="#71829c" stroke-width="4"/>
+    <path d="M145 205q-4 11-2 15" stroke="#f0ffbc" stroke-width="5" fill="none"/>
+    <path d="M231 25l6 16 15 5-15 5-6 16-5-16-16-5 16-5z" fill="#56cfa8" stroke="none"/>
+  </g>
+</svg>

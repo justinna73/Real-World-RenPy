@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="280" height="280" viewBox="0 0 280 280">
+  <title>스X벅스 기프티콘</title>
+  <ellipse cx="140" cy="239" rx="110" ry="12" fill="#c8dcd2"/>
+  <g stroke="#254b47" stroke-width="6" stroke-linejoin="round" stroke-linecap="round">
+    <g transform="rotate(-10 140 140)">
+    <path d="M24 76Q24 63 38 63H240Q256 63 256 78V118Q228 140 256 161V204Q256 217 240 217H38Q24 217 24 204V161Q52 140 24 118Z" fill="#54c1a0"/>
+    <path d="M47 81H185V199H47V170Q66 140 47 110Z" fill="#fff2d2" stroke-width="4"/>
+    <path d="M185 66v11m0 12v12m0 12v12m0 12v12m0 12v12m0 12v12m0 12v6" fill="none"/>
+    <path d="M211 103h12m-12 13h17m-17 9h12m-12 15h19m-19 10h12m-12 8h15m-15 14h12" stroke-width="5"/>
+    <path d="M136 130h15q18 0 10 17-5 10-24 8" fill="none"/>
+    <path d="M81 125h62v15q0 35-31 35t-31-35Z" fill="#8edab9"/>
+    <path d="M74 176h78" stroke-width="7"/>
+    <path d="M100 113q-9-7 0-15m21 15q-9-7 0-15" stroke="#bd7349" fill="none" stroke-width="5"/>
+    <path d="M112 144q-10-10-13-2-4 7 13 17 17-10 13-17-3-8-13 2" fill="#f26a78" stroke="none"/>
+    </g>
+    <path d="M41 30l6 16 16 6-16 6-6 16-6-16-16-6 16-6z" fill="#ffc336" stroke="none"/>
+  </g>
+</svg>

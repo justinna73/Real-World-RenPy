@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="280" height="280" viewBox="0 0 280 280">
+  <title>명품 백</title>
+  <ellipse cx="140" cy="239" rx="110" ry="12" fill="#eac1bf"/>
+  <g stroke="#683244" stroke-width="6" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M89 97V80q0-52 51-52t51 52v17" stroke-width="18" fill="none"/>
+    <path d="M89 97V80q0-52 51-52t51 52v17" stroke="#f08985" stroke-width="7" fill="none"/>
+    <path d="M48 99q2-12 16-12h152q14 0 16 12l20 116q2 16-17 16H45q-19 0-17-16z" fill="#ba4360"/>
+    <path d="M52 94h176v117q0 20-18 20H70q-18 0-18-20z" fill="#ef6a79"/>
+    <path stroke="#d85168" stroke-width="4" d="M54 157l70 71M96 154l73 74m-28-75 72 72m-25-69 37 37M55 197l72-72M63 225l89-89m-41 92 87-87m-40 87 65-65m-21 65 24-24" fill="none"/>
+    <path d="M47 99q0-14 17-14h152q17 0 17 14v28q-45 34-93 36-48-2-93-36z" fill="#ff968f"/>
+    <path d="M61 119q37 27 79 29 42-2 79-29" stroke="#ffd5b7" stroke-width="4" fill="none"/>
+    <rect x="121" y="142" width="38" height="34" rx="8" fill="#ffcf58"/>
+    <path d="M140 155v9" stroke-width="8"/>
+    <path d="M68 84q-24 21-33 55l13-5 5 11q10-34 23-53z" fill="#fff0be" stroke-width="4"/>
+    <path d="M214 24l6 17 17 6-17 6-6 17-6-17-17-6 17-6z" stroke="none" fill="#f9a63c"/>
+  </g>
+</svg>

@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="280" height="280" viewBox="0 0 280 280">
+  <title>게임 키링</title>
+  <ellipse cx="138" cy="246" rx="99" ry="12" fill="#dfcee2"/>
+  <g stroke="#493758" stroke-width="6" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="168" cy="64" r="47" fill="#ffce67"/>
+    <circle cx="168" cy="64" r="32" fill="#fff7e1"/>
+    <path d="M138 44Q148 29 166 25" stroke="#fffede" fill="none"/>
+    <path d="M155 92Q163 99 157 114L146 140Q134 151 124 140Q118 134 123 125L138 99Q144 88 155 92Z" fill="#ffc449"/>
+    <path d="M57 137L87 130L158 149Q201 134 213 170L228 221Q231 245 214 250Q200 254 184 235L161 211L98 195L71 212Q42 230 31 207Q26 195 35 179Z" fill="#7150ad"/>
+    <path d="M61 134Q75 106 111 126L159 139Q206 126 215 165L228 219Q224 249 198 228L166 196L96 180L63 202Q27 222 33 183Z" fill="#b899fa"/>
+    <path d="M55 161L67 139Q79 122 94 128" stroke="#f5edff" fill="none"/>
+    <path d="M93 135L107 139L104 154L118 158L114 171L99 167L95 182L81 178L85 163L70 159L74 145L89 149Z" fill="#493758" stroke-width="3"/>
+    <circle cx="165" cy="173" r="10" fill="#ff6a92"/>
+    <circle cx="189" cy="157" r="10" fill="#64e7d3"/>
+    <path d="M126 174L139 177"/>
+  </g>
+  <path d="M56 40L61 58L79 64L61 69L56 87L50 69L32 64L50 58Z" fill="#ffc244"/>
+</svg>

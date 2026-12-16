@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="280" height="280" viewBox="0 0 280 280">
+  <title>디저트 케이터링</title>
+  <ellipse cx="140" cy="239" rx="110" ry="12" fill="#f0c8bb"/>
+  <g stroke="#733952" stroke-width="6" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M134 36h12v182l40 11v9H94v-9l40-11z" fill="#f9c867"/>
+    <circle cx="140" cy="35" r="15" fill="none"/>
+    <path fill="#ffdfa3" d="M23 192q2 22 117 22t117-22z"/>
+    <ellipse cx="140" cy="190" rx="117" ry="16" fill="#ffefd9"/>
+    <path d="M62 106q0 18 78 18t78-18z" fill="#efab6c"/>
+    <ellipse cx="140" cy="105" rx="78" ry="11" fill="#fff0da"/>
+    <path d="M70 81h52l-8 24H78z" fill="#a893d6" stroke-width="4"/>
+    <path d="M72 84q-13-7 1-17-4-8 11-10-2-13 17-15-4 10 10 14 12 3 9 11 13 8 0 17z" fill="#ffe2dd" stroke-width="5"/>
+    <circle cx="96" cy="44" r="9" fill="#ef596b" stroke-width="4"/>
+    <path d="M164 61h43v43h-43z" fill="#ffe695" stroke-width="5"/>
+    <path d="M166 86h39" stroke="#f19091" stroke-width="6"/>
+    <path d="M161 75V60q21-10 49 0v22q-12 5-12-9-8 5-14-2-10 12-23 4Z" fill="#fdf3db" stroke-width="4"/>
+    <circle cx="184" cy="51" r="9" fill="#fa7870" stroke-width="4"/>
+    <rect x="39" y="167" width="57" height="24" rx="12" fill="#87d9aa" stroke-width="4"/>
+    <rect x="42" y="142" width="57" height="24" rx="12" fill="#ff9faa" stroke-width="4"/>
+    <path d="M44 180h47m-44-26h46" stroke="#fff8cf" stroke-width="5"/>
+    <path d="M114 155h51l-6 39h-39z" fill="#f69988" stroke-width="5"/>
+    <path d="M113 161q-12-11 8-18 0-16 24-17-1 9 10 13 23 7 12 22z" fill="#fff0cf" stroke-width="4"/>
+    <path d="M186 185q-8-30 13-41 22-12 36 8 10 14-1 33z" fill="#96514d" stroke-width="5"/>
+    <path d="M186 159q9-29 38-19 17 5 15 20-10 12-18 1-12 12-20 0-8 6-15-2z" fill="#ffe59f" stroke-width="4"/>
+    <path fill="#f7ae38" stroke="none" d="M45 79l5 14 13 5-13 5-5 14-5-14-13-5 13-5zM236 60l4 11 11 4-11 4-4 11-4-11-11-4 11-4z"/>
+  </g>
+</svg>

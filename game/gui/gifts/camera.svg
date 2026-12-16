@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="280" height="280" viewBox="0 0 280 280">
+  <title>필름 카메라</title>
+  <ellipse cx="140" cy="236" rx="111" ry="13" fill="#bbd6d0"/>
+  <g stroke="#283c50" stroke-width="6" stroke-linejoin="round">
+    <rect x="45" y="58" width="38" height="28" rx="6" fill="#ff876d"/>
+    <path d="M95 88L108 49H178L190 88Z" fill="#fbefd9"/>
+    <rect x="122" y="60" width="43" height="17" rx="6" fill="#45697a"/>
+    <rect x="21" y="80" width="238" height="146" rx="21" fill="#ffffed"/>
+    <path d="M21 120H259V202H21Z" fill="#51baa4"/>
+    <path d="M41 120H64V201H41Z" fill="#378c87" stroke="none"/>
+    <rect x="204" y="91" width="37" height="18" rx="5" fill="#ffdb81" stroke-width="4"/>
+    <circle cx="55" cy="101" r="8" fill="#ff7493" stroke-width="4"/>
+    <circle cx="146" cy="158" r="65" fill="#c9e7df"/>
+    <circle cx="146" cy="158" r="49" fill="#426177"/>
+    <circle cx="146" cy="158" r="34" fill="#293e59"/>
+  </g>
+  <path d="M123 159Q123 138 145 135" fill="none" stroke="#94f4e1" stroke-width="11" stroke-linecap="round"/>
+  <circle cx="163" cy="172" r="8" fill="#fefce8"/>
+  <path d="M225 12L230 31L249 36L230 42L225 60L220 42L201 36L220 31Z" fill="#ffb836"/>
+</svg>

@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="280" height="280" viewBox="0 0 280 280">
+  <title>레몬 소다</title>
+  <ellipse cx="140" cy="247" rx="79" ry="12" fill="#acdcdc"/>
+  <g stroke="#244e5f" stroke-width="6" stroke-linejoin="round" stroke-linecap="round">
+    <path fill="#fd737c" d="M104 110L89 47L50 29L56 16L101 36L119 107Z"/>
+    <path fill="#d7faff" d="M52 82H225L203 231Q202 243 183 243H95Q74 243 73 229Z"/>
+    <path fill="#4acecf" stroke="none" d="M62 129Q93 113 137 133T215 119L201 228Q198 238 183 238H94Q80 238 77 228Z"/>
+    <path fill="none" stroke="#fff" stroke-width="9" d="M79 128L89 198"/>
+    <circle cx="119" cy="186" r="11" fill="#abf2e6" stroke="none"/>
+    <circle cx="152" cy="154" r="8" fill="#fff" stroke="none"/>
+    <circle cx="159" cy="209" r="13" fill="#b1fff3" stroke="none"/>
+    <rect x="42" y="73" width="194" height="23" rx="10" fill="#f7fffb"/>
+    <circle cx="206" cy="80" r="48" fill="#ffd850" stroke="#925c24"/>
+    <circle cx="206" cy="80" r="36" fill="#ffbf24" stroke="#fffad1"/>
+    <path d="M206 44V116M175 62L237 98M175 98L237 62" stroke="#fffad1" stroke-width="5"/>
+    <circle cx="133" cy="39" r="9" fill="#55d3c7" stroke="none"/>
+    <circle cx="144" cy="20" r="5" fill="#6ee4db" stroke="none"/>
+  </g>
+</svg>

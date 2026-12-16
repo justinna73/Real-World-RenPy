@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="280" height="280" viewBox="0 0 280 280">
+  <title>야구 모자</title>
+  <ellipse cx="140" cy="225" rx="115" ry="12" fill="#bdcfeb"/>
+  <g stroke="#253c68" stroke-width="6" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M46 141Q42 48 144 49Q236 47 252 151L246 193L138 199Z" fill="#6286ed"/>
+    <path d="M46 147Q46 57 142 49Q189 91 175 177Z" fill="#fff9e2"/>
+    <path d="M142 50Q201 68 214 151" stroke="#a9beff" fill="none" stroke-width="6"/>
+    <ellipse cx="143" cy="48" rx="15" ry="9" fill="#ff756c"/>
+    <path d="M42 146Q65 130 169 158L250 158L249 196Q201 188 159 199Q101 222 37 205Q6 197 21 176Z" fill="#ef5367"/>
+    <path d="M42 146Q99 142 174 160Q153 194 70 194Q44 195 19 184Z" fill="#ff9580"/>
+    <path d="M102 70L111 90L135 94L117 110L121 132L101 119L80 131L83 108L67 93L92 90Z" fill="#ffbd49" stroke-width="5"/>
+    <path d="M48 175Q81 184 125 173" fill="none" stroke="#ffc5a1" stroke-width="7"/>
+    <circle cx="210" cy="114" r="7" fill="#253c68" stroke="none"/>
+  </g>
+</svg>

@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="280" height="280" viewBox="0 0 280 280">
+  <title>별빛 노트</title>
+  <ellipse cx="140" cy="249" rx="105" ry="12" fill="#cfc5ed"/>
+  <g stroke="#3d3066" stroke-width="6" stroke-linejoin="round" stroke-linecap="round">
+    <g transform="rotate(-8 140 139)">
+    <rect x="55" y="36" width="180" height="203" rx="15" fill="#a499d3"/>
+    <rect x="50" y="30" width="177" height="198" rx="13" fill="#fffbee"/>
+    <rect x="47" y="22" width="177" height="195" rx="13" fill="#7861c9"/>
+    <path d="M182 23H199V216H182Z" fill="#ff99b2" stroke-width="4"/>
+    <path fill="#ffda6c" d="M120 58L135 91L172 96L144 122L151 157L120 140L87 157L94 121L67 96L103 91Z"/>
+    <path d="M120 83L113 101L95 103" stroke="#fff6b7" fill="none" stroke-width="6"/>
+    <path d="M79 187H152" stroke="#f9eadb" stroke-width="8"/>
+    <path d="M29 58H58M29 97H58M29 135H58M29 174H58" stroke-width="15"/>
+    <path d="M29 58H58M29 97H58M29 135H58M29 174H58" stroke="#edeafa" stroke-width="7"/>
+    <circle cx="80" cy="60" r="5" stroke="none" fill="#d3d4ff"/>
+    <path d="M153 38L157 49L168 54L157 58L153 70L149 58L138 54L149 49Z" fill="#fff3ed" stroke="none"/>
+    </g>
+  </g>
+</svg>

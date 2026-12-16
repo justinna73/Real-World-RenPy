@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128">
+  <title>C</title>
+  <defs>
+    <linearGradient id="metal" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#dec0ac"/><stop offset=".43" stop-color="#c19b88"/>
+      <stop offset=".46" stop-color="#ad8171"/><stop offset="1" stop-color="#c69981"/>
+    </linearGradient>
+  </defs>
+  <g fill-rule="evenodd" stroke-linejoin="round">
+    <path transform="translate(0,5)" d="M107 31Q90 12 69 13Q20 14 20 64Q20 113 67 114Q93 114 108 94L90 78Q80 91 68 91Q47 91 47 64Q47 37 68 37Q83 37 89 48Z" stroke="#764e43" stroke-width="7" fill="#987063"/>
+    <path d="M107 31Q90 12 69 13Q20 14 20 64Q20 113 67 114Q93 114 108 94L90 78Q80 91 68 91Q47 91 47 64Q47 37 68 37Q83 37 89 48Z" stroke="#764e43" stroke-width="7" fill="url(#metal)"/>
+  </g>
+  <path fill="#976b56" d="M34 29L51 41L49 36L58 36L45 26L42 32ZM27 60L40 57L34 54L38 49L24 51ZM85 94L75 107L79 104L83 111L93 104L83 102Z"/>
+  <circle cx="70" cy="26" r="4" fill="#a67b69"/><circle cx="61" cy="100" r="3" fill="#9a6d5d"/>
+</svg>

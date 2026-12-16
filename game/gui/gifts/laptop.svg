@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="280" height="280" viewBox="0 0 280 280">
+  <title>노트북</title>
+  <ellipse cx="140" cy="239" rx="110" ry="12" fill="#c1c8e9"/>
+  <g stroke="#343355" stroke-width="6" stroke-linejoin="round" stroke-linecap="round">
+    <rect x="37" y="37" width="206" height="148" rx="15" fill="#4a547c"/>
+    <rect x="48" y="49" width="184" height="119" rx="6" fill="#f9a9af" stroke-width="4"/>
+    <path fill="#ffd38e" d="M51 120q97-40 178-5v50H51z" stroke="none"/>
+    <circle cx="155" cy="100" r="24" fill="#fffcce" stroke="none"/>
+    <path d="M51 143l33-32 16 9 21-15 39 29 31-25 38 20v37H51z" fill="#b18dbd" stroke="none"/>
+    <path d="M51 127l26 5 18 13 46 5 40-15 23 3 25-18v46H51z" fill="#756fba" stroke="none"/>
+    <path d="M65 80q12-3 23 7 10-10 22-7" fill="none" stroke-width="4"/>
+    <path d="M40 179h200l26 38q3 10-12 17H26q-16-7-12-17z" fill="#8385af"/>
+    <path d="M40 179h200l26 38H14z" fill="#c6d3f4"/>
+    <path d="M60 187h160l7 12H53z" fill="#7182aa" stroke-width="4"/>
+    <path d="M86 187l-3 11m24-11-1 11m22-11v11m22-11v11m22-11 1 11m22-11 3 11" stroke-width="3"/>
+    <path d="M118 209h44" stroke="#fffefc" stroke-width="6"/>
+    <path d="M226 8l6 17 17 6-17 6-6 17-6-17-17-6 17-6z" stroke="none" fill="#ffb43a"/>
+  </g>
+</svg>

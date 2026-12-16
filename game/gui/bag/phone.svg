@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="284" height="336" viewBox="0 0 284 336">
+  <title>휴대폰</title>
+  <rect x="2" y="10" width="280" height="325" rx="35" fill="#95dbc5"/>
+  <rect x="2" y="2" width="280" height="326" rx="35" fill="#d6f6e9" stroke="#95dbc5" stroke-width="3"/>
+  <circle cx="141" cy="138" r="109" fill="#fff" opacity=".6"/>
+  <ellipse cx="146" cy="236" rx="82" ry="11" fill="#95dbc5"/>
+  <path d="M43 39L47 53L60 57L47 62L43 75L39 62L26 57L39 53ZM238 185L244 198L256 203L244 207L238 220L234 207L220 203L234 198Z" fill="#469d8c"/>
+  <circle cx="232" cy="41" r="7" fill="#fff"/>
+  <g stroke="#254555" stroke-width="6" stroke-linejoin="round" stroke-linecap="round">
+    <g transform="rotate(-11 145 136)">
+    <rect x="85" y="35" width="124" height="202" rx="25" fill="#47afab"/>
+    <rect x="78" y="30" width="124" height="200" rx="24" fill="#f9fff4"/>
+    <rect x="90" y="45" width="100" height="165" rx="16" fill="#a3ecdb" stroke-width="4"/>
+    <path d="M124 53H157M130 198H150" stroke-width="7"/>
+    <path d="M103 82L179 82V105L102 175Z" stroke="none" fill="#cdfaea"/>
+    </g>
+    <path d="M146 79Q146 60 167 60H229Q251 60 251 82V119Q251 140 230 140H188L162 157L164 139Q146 136 146 119Z" fill="#fff8e9"/>
+    <path d="M199 124C181 111 163 100 174 87Q183 76 199 90Q214 76 224 87C234 100 217 113 199 124Z" fill="#ff687f" stroke="none"/>
+    <path d="M57 110L44 99M52 128H31M58 146L44 157" stroke="#368779" stroke-width="7"/>
+  </g>
+</svg>

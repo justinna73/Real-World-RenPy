@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="280" height="280" viewBox="0 0 280 280">
+  <title>다꾸 스티커</title>
+  <ellipse cx="140" cy="239" rx="110" ry="12" fill="#dcc7de"/>
+  <g stroke="#63395e" stroke-width="6" stroke-linejoin="round" stroke-linecap="round">
+    <g transform="rotate(8 140 140)">
+    <rect x="54" y="34" width="171" height="198" rx="15" fill="#9bacf4"/>
+    <path d="M68 48h144v168H68z" fill="#d2ceff" stroke="none"/>
+    </g>
+    <g transform="rotate(-9 140 140)">
+    <path d="M49 45q0-14 14-14h144q14 0 14 14v146l-43 43H63q-14 0-14-14z" fill="#fff6dc"/>
+    <path d="M178 234v-29q0-14 14-14h29z" fill="#ffbba8"/>
+    <path d="M100 51l10 22 25 3-18 17 4 25-21-12-21 12 4-25-18-17 25-3z" fill="#ffdb64" stroke-width="4"/>
+    <path d="M91 86v4m18-4v4" stroke-width="5"/>
+    <path d="M96 95q4 5 8 0" fill="none" stroke-width="3"/>
+    <path d="M171 69q-19-24-31-6-14 22 31 48 43-26 31-48-12-18-31 6Z" fill="#ff92b1" stroke-width="5"/>
+    <path d="M148 72q3-9 10-6" stroke="#fff" stroke-width="5" fill="none"/>
+    <path d="M82 157q-17-27-6-32 10-6 24 22 4-29 16-27 15 5 2 33 20 12 10 33-7 16-29 16t-29-16q-8-17 12-29z" fill="#fff" stroke-width="5"/>
+    <path d="M88 169v3m21-3v3" stroke-width="6"/>
+    <path d="M93 180q3 3 6 0 3 3 6 0" stroke-width="3" fill="none"/>
+    <path d="M163 131q9-25 21-1 24-5 16 15 16 22-9 21-7 21-23 5-24 8-19-14-18-20 14-26z" fill="#75d6bf" stroke-width="4"/>
+    <circle cx="174" cy="150" r="9" fill="#ffe59f" stroke-width="4"/>
+    </g>
+    <path fill="#fbaf41" stroke="none" d="M228 22l6 17 16 6-16 5-6 16-6-16-16-5 16-6zM35 157l4 12 13 4-13 4-4 12-4-12-12-4 12-4z"/>
+  </g>
+</svg>

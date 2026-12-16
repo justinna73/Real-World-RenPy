@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="284" height="336" viewBox="0 0 284 336">
+  <title>선물</title>
+  <rect x="2" y="10" width="280" height="325" rx="35" fill="#fbbcc1"/>
+  <rect x="2" y="2" width="280" height="326" rx="35" fill="#ffecdc" stroke="#fbbcc1" stroke-width="3"/>
+  <circle cx="141" cy="138" r="109" fill="#fff" opacity=".6"/>
+  <ellipse cx="146" cy="236" rx="82" ry="11" fill="#fbbcc1"/>
+  <path d="M43 39L47 53L60 57L47 62L43 75L39 62L26 57L39 53ZM238 185L244 198L256 203L244 207L238 220L234 207L220 203L234 198Z" fill="#ff929c"/>
+  <circle cx="232" cy="41" r="7" fill="#fff"/>
+  <g stroke="#82384b" stroke-width="6" stroke-linejoin="round" stroke-linecap="round">
+    <g transform="rotate(-6 143 144)">
+    <path d="M142 100Q74 100 69 62C63 15 125 23 142 100ZM142 100Q149 39 183 34C226 27 231 94 142 100Z" fill="#ff677e"/>
+    <path d="M95 54Q112 58 121 75M168 72Q178 56 192 57" stroke="#ffd8d7" stroke-width="7"/>
+    <rect x="54" y="109" width="178" height="122" rx="13" fill="#ffd160"/>
+    <path d="M59 129H228V153H59Z" fill="#ff9e3f" stroke="none"/>
+    <rect x="42" y="88" width="202" height="48" rx="10" fill="#ffe38f"/>
+    <path d="M122 89H162V231H122Z" fill="#fc6280"/>
+    <rect x="123" y="69" width="40" height="25" rx="10" fill="#ff9a9b"/>
+    <path d="M70 104H101M74 167V207" stroke="#fff5d8" stroke-width="7"/>
+    <path d="M189 184L197 164L205 184L221 191L205 197L197 214L189 197L173 191Z" fill="#fff8e4" stroke="none"/>
+    </g>
+  </g>
+</svg>

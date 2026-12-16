@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="280" height="280" viewBox="0 0 280 280">
+  <title>농구공</title>
+  <ellipse cx="140" cy="246" rx="85" ry="12" fill="#eac4ae"/>
+  <g stroke="#592f30" stroke-width="6" stroke-linejoin="round" stroke-linecap="round">
+    <circle cx="140" cy="135" r="109" fill="#fa8741"/>
+    <path d="M43 183Q133 254 208 164Q239 123 222 65Q261 121 235 185Q207 244 139 241Q73 239 43 183Z" stroke="none" fill="#d8552c"/>
+    <path d="M86 41Q175 101 205 222M38 173Q158 147 236 82M54 69Q113 123 111 239M153 28Q147 118 236 182" stroke-width="8" fill="none"/>
+    <path d="M49 135Q53 113 65 94M78 76Q88 66 98 61" stroke="#ffce74" stroke-width="10" fill="none"/>
+    <path fill="#ffda69" stroke="none" d="M235 23L240 40L256 46L240 50L235 68L230 50L213 46L230 40Z"/>
+  </g>
+</svg>

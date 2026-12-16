@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="280" height="280" viewBox="0 0 280 280">
+  <title>만년필</title>
+  <ellipse cx="140" cy="246" rx="115" ry="12" fill="#b8c8df"/>
+  <g stroke="#2b3852" stroke-width="6" stroke-linejoin="round" stroke-linecap="round">
+    <g transform="rotate(42 140 140)">
+    <path d="M110 53Q110 7 141 2Q171 7 171 53L164 188L116 188Z" fill="#236885"/>
+    <path d="M129 35Q126 46 126 86" stroke="#6ccac2" stroke-width="9" fill="none"/>
+    <rect x="107" y="77" width="67" height="16" rx="6" fill="#ffd366"/>
+    <path d="M160 27L177 44V92L162 113L153 45Z" fill="#ffce5e" stroke-width="4"/>
+    <path d="M116 183H164L176 211Q156 229 143 267L137 267Q125 230 105 211Z" fill="#ffd261"/>
+    <rect x="109" y="165" width="62" height="21" rx="5" fill="#fbd17b"/>
+    <path d="M140 210V260" stroke-width="5"/>
+    <circle cx="140" cy="209" r="8" fill="#2b3852" stroke="none"/>
+    <path d="M121 196L118 209L129 221" stroke="#fff0a7" stroke-width="6" fill="none"/>
+    </g>
+    <path d="M26 244Q58 225 85 234T152 226Q181 211 199 223" stroke="#3c72a5" fill="none" stroke-width="7"/>
+    <path d="M75 39L80 58L97 63L80 68L75 87L69 68L51 63L69 58Z" stroke="none" fill="#f4b630"/>
+  </g>
+</svg>

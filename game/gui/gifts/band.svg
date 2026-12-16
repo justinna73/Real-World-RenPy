@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="280" height="280" viewBox="0 0 280 280">
+  <title>운동용 손목 밴드</title>
+  <ellipse cx="140" cy="252" rx="96" ry="12" fill="#d2c5e5"/>
+  <g stroke="#3c375c" stroke-width="6" stroke-linejoin="round" stroke-linecap="round">
+    <g transform="rotate(-19 140 140)">
+    <path fill="#7b71cc" d="M36 80Q36 40 140 40Q244 40 244 80V203Q244 243 140 243Q36 243 36 203Z"/>
+    <ellipse cx="140" cy="80" rx="104" ry="40" fill="#98f0dd"/>
+    <ellipse cx="140" cy="80" rx="77" ry="21" fill="#423c75"/>
+    <path d="M39 120Q64 146 140 146Q212 146 241 121V157Q214 181 139 181Q67 181 39 154Z" fill="#ffefca" stroke="none"/>
+    <path d="M41 179Q86 221 238 181" fill="none" stroke="#f7a0bf" stroke-width="11"/>
+    <path d="M156 119L111 174H136L122 215L175 154H144Z" fill="#ffc648" stroke-width="5"/>
+    <path d="M62 179V195M77 186V202M91 192V207M190 191V206M204 187V202M219 182V197" stroke="#b5abfc" stroke-width="5"/>
+    </g>
+  </g>
+</svg>

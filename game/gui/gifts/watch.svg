@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="280" height="280" viewBox="0 0 280 280">
+  <title>러닝 워치</title>
+  <ellipse cx="140" cy="249" rx="94" ry="12" fill="#babfd8"/>
+  <g stroke="#28334f" stroke-width="6" stroke-linejoin="round" stroke-linecap="round">
+    <g transform="rotate(14 140 140)">
+    <rect x="82" y="18" width="116" height="241" rx="26" fill="#8365d6"/>
+    <path d="M104 31V56M174 31V56M104 218V242M174 218V242" fill="none" stroke="#c6abff" stroke-width="7"/>
+    <path d="M134 230H146M134 246H146" stroke-width="8"/>
+    <rect x="210" y="105" width="26" height="42" rx="9" fill="#ff887a"/>
+    <rect x="54" y="54" width="171" height="166" rx="43" fill="#a9b5dc"/>
+    <rect x="66" y="65" width="146" height="140" rx="35" fill="#25334e"/>
+    <path d="M137 174Q73 137 97 109Q115 89 137 114Q161 88 180 108Q205 135 137 174Z" fill="#ff5479" stroke="none"/>
+    <path d="M79 139H117L128 121L141 153L153 135L163 139H198" stroke="#99ffe6" fill="none" stroke-width="7"/>
+    <path d="M116 184H163" stroke="#fbe7c6" stroke-width="5"/>
+    </g>
+    <path d="M45 29L50 47L66 51L50 56L45 73L40 56L23 51L40 47Z" fill="#ffd467" stroke="none"/>
+  </g>
+</svg>

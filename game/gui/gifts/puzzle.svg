@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="280" height="280" viewBox="0 0 280 280">
+  <title>입체 퍼즐</title>
+  <ellipse cx="140" cy="246" rx="92" ry="12" fill="#c9c6e7"/>
+  <g stroke="#363054" stroke-width="6" stroke-linejoin="round" stroke-linecap="round">
+    <g stroke-width="5">
+    <path d="M140 24l34 18 -34 18 -34 -18Z" fill="#ffc549"/>
+    <path d="M106 42l34 18 -34 18 -34 -18Z" fill="#fff4d4"/>
+    <path d="M72 60l34 18 -34 18 -34 -18Z" fill="#ff734f"/>
+    <path d="M174 42l34 18 -34 18 -34 -18Z" fill="#72e9c8"/>
+    <path d="M140 60l34 18 -34 18 -34 -18Z" fill="#ffc549"/>
+    <path d="M106 78l34 18 -34 18 -34 -18Z" fill="#ff734f"/>
+    <path d="M208 60l34 18 -34 18 -34 -18Z" fill="#fff4d4"/>
+    <path d="M174 78l34 18 -34 18 -34 -18Z" fill="#ffc549"/>
+    <path d="M140 96l34 18 -34 18 -34 -18Z" fill="#72e9c8"/>
+    <path d="M38 78l34 18 0 39 -34 -18Z" fill="#87c9fc"/>
+    <path d="M38 117l34 18 0 39 -34 -18Z" fill="#ff714f"/>
+    <path d="M38 156l34 18 0 39 -34 -18Z" fill="#9686f7"/>
+    <path d="M72 96l34 18 0 39 -34 -18Z" fill="#ff714f"/>
+    <path d="M72 135l34 18 0 39 -34 -18Z" fill="#87c9fc"/>
+    <path d="M72 174l34 18 0 39 -34 -18Z" fill="#72e9c8"/>
+    <path d="M106 114l34 18 0 39 -34 -18Z" fill="#ffc549"/>
+    <path d="M106 153l34 18 0 39 -34 -18Z" fill="#9686f7"/>
+    <path d="M106 192l34 18 0 39 -34 -18Z" fill="#ff714f"/>
+    <path d="M140 132l34 -18 0 39 -34 18Z" fill="#9686f7"/>
+    <path d="M140 171l34 -18 0 39 -34 18Z" fill="#72e9c8"/>
+    <path d="M140 210l34 -18 0 39 -34 18Z" fill="#fff4d4"/>
+    <path d="M174 114l34 -18 0 39 -34 18Z" fill="#72e9c8"/>
+    <path d="M174 153l34 -18 0 39 -34 18Z" fill="#ffc549"/>
+    <path d="M174 192l34 -18 0 39 -34 18Z" fill="#ff714f"/>
+    <path d="M208 96l34 -18 0 39 -34 18Z" fill="#87c9fc"/>
+    <path d="M208 135l34 -18 0 39 -34 18Z" fill="#fff4d4"/>
+    <path d="M208 174l34 -18 0 39 -34 18Z" fill="#9686f7"/>
+    </g>
+  </g>
+</svg>

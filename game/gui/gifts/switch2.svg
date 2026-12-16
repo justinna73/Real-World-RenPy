@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="280" height="280" viewBox="0 0 280 280">
+  <title>닌X도 스위치 2</title>
+  <ellipse cx="140" cy="239" rx="110" ry="12" fill="#c4cee2"/>
+  <g stroke="#303651" stroke-width="6" stroke-linejoin="round" stroke-linecap="round">
+    <g transform="rotate(-6 140 140)">
+    <rect x="14" y="76" width="252" height="142" rx="40" fill="#54608d"/>
+    <rect x="14" y="65" width="252" height="142" rx="40" fill="#ccb0fa"/>
+    <path d="M211 65h15q40 0 40 40v62q0 40-40 40h-15z" fill="#ffbe65"/>
+    <rect x="62" y="65" width="156" height="142" fill="#3a4466"/>
+    <rect x="73" y="77" width="134" height="118" rx="5" fill="#86d8f4" stroke-width="4"/>
+    <circle cx="169" cy="106" r="16" fill="#fff095" stroke="none"/>
+    <path d="M76 171l44-58 38 44 23-23 24 21v37H76Z" fill="#8590db" stroke="none"/>
+    <path d="M101 138l19-25 18 21-12-4-8 7-7-4z" fill="#fff8d9" stroke="none"/>
+    <path d="M76 164q31-14 65 2t64 0v26H76z" fill="#53b798" stroke="none"/>
+    <path d="M113 192l25-29 23 29" fill="#ffe6aa" stroke="none"/>
+    <circle cx="38" cy="110" r="14" fill="#656d95"/>
+    <path d="M39 143v27m-13-13h26" stroke-width="9"/>
+    <circle cx="242" cy="158" r="13" fill="#656d95"/>
+    <path d="M241 98v2m-11 9v2m22-2v2m-11 9v2" stroke-width="8"/>
+    <path d="M85 90h25" stroke="#f5fffc" stroke-width="7"/>
+    </g>
+    <path fill="#e478a8" stroke="none" d="M75 21l6 14 14 5-14 5-6 15-5-15-15-5 15-5z"/>
+    <path fill="#ffa62d" stroke="none" d="M220 219l5 11 10 4-10 4-5 12-4-12-11-4 11-4z"/>
+  </g>
+</svg>

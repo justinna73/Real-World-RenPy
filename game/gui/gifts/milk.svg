@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="280" height="280" viewBox="0 0 280 280">
+  <title>딸기 우유</title>
+  <ellipse cx="144" cy="247" rx="88" ry="13" fill="#efc2cd"/>
+  <g stroke="#782e49" stroke-width="6" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M61 93L93 45V25H193V46L223 91V230L160 250L61 230Z" fill="#fc7794"/>
+    <path d="M61 93L93 45H193L160 101Z" fill="#fff9eb"/>
+    <path d="M160 101L193 45L223 91Z" fill="#db365f"/>
+    <path d="M160 101L223 91V230L160 250Z" fill="#f45b80"/>
+    <path d="M61 93L160 101V250L61 230Z" fill="#ffacbd"/>
+    <path d="M77 108L77 134M108 36H179" stroke="#fff5d4" stroke-width="5"/>
+    <path d="M178 120L206 114M178 133L196 129M178 207L204 199M178 219L204 211" stroke="#ffdadc" stroke-width="5"/>
+  </g>
+  <path fill="#fff5e5" d="M64 207Q86 197 104 210Q134 225 157 213V246L64 227Z"/>
+  <path fill="#ff3855" stroke="#8e214b" stroke-width="5" d="M86 145Q93 131 109 138Q130 132 138 150Q145 166 121 195Q114 203 105 195Q77 165 86 145Z"/>
+  <path fill="#57bba0" stroke="#2f625c" stroke-width="4" stroke-linejoin="round" d="M111 135L93 123L97 140L89 149L108 144L114 155L119 144L133 144L123 136L125 119Z"/>
+  <path d="M98 156L100 160M122 159L121 163M111 175L112 179" stroke="#fff4bc" stroke-width="5" stroke-linecap="round"/>
+</svg>

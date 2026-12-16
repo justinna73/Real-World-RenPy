@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128">
+  <title>S</title>
+  <defs>
+    <linearGradient id="metal" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#fff6a3"/><stop offset=".43" stop-color="#ffca29"/>
+      <stop offset=".46" stop-color="#f89812"/><stop offset="1" stop-color="#ffd63e"/>
+    </linearGradient>
+  </defs>
+  <g fill-rule="evenodd" stroke-linejoin="round">
+    <path transform="translate(0,5)" d="M96 19Q88 11 63 11C38 11 23 24 23 43Q23 67 55 73L66 76Q79 79 78 85Q78 94 64 94Q47 94 30 81L17 102Q35 116 64 116C94 116 108 101 108 81Q108 60 77 51L63 48Q51 45 51 39Q51 32 64 32Q76 32 89 41L102 24Z" stroke="#803b1b" stroke-width="7" fill="#ba620d"/>
+    <path d="M96 19Q88 11 63 11C38 11 23 24 23 43Q23 67 55 73L66 76Q79 79 78 85Q78 94 64 94Q47 94 30 81L17 102Q35 116 64 116C94 116 108 101 108 81Q108 60 77 51L63 48Q51 45 51 39Q51 32 64 32Q76 32 89 41L102 24Z" stroke="#803b1b" stroke-width="7" fill="url(#metal)"/>
+  </g>
+  <path d="M32 44Q31 21 62 19M50 61L72 67" fill="none" stroke="#fffde3" stroke-linecap="round" stroke-width="6"/>
+  <path fill="#fffce8" stroke="#f69912" stroke-width="2" d="M21 13Q21 31 39 32Q22 34 21 51Q19 34 4 32Q19 31 21 13ZM108 74Q109 87 122 89Q110 90 108 104Q106 90 94 89Q106 87 108 74Z"/>
+  <path fill="#ffd434" d="M108 11L113 22L126 24L116 33L119 46L108 39L97 46L100 33L90 24L103 22Z"/>
+  <circle cx="39" cy="108" r="4" fill="#fff5ca"/>
+</svg>

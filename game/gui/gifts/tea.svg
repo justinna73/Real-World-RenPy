@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="280" height="280" viewBox="0 0 280 280">
+  <title>꽃차 세트</title>
+  <ellipse cx="140" cy="233" rx="96" ry="12" fill="#dfbdcc"/>
+  <g stroke="#764157" stroke-width="6" stroke-linejoin="round" stroke-linecap="round">
+    <rect x="134" y="53" width="117" height="147" rx="13" fill="#ba94ee"/>
+    <rect x="125" y="39" width="135" height="39" rx="10" fill="#976dca"/>
+    <path d="M145 58H214" stroke="#debafa"/>
+    <g fill="#ff91ba" stroke-width="4">
+    <path d="M199 106C217 76 241 100 227 118C252 131 237 158 215 148C200 173 178 156 185 138C160 134 163 104 187 111Q189 102 199 106Z"/>
+    <circle cx="206" cy="127" r="12" fill="#ffdf60"/></g>
+    <path d="M20 203Q19 196 43 194H207Q237 196 215 211Q193 235 120 234Q44 233 20 203Z" fill="#8cddd0"/>
+    <path d="M160 144Q213 124 204 156Q199 184 154 184" stroke-width="15" fill="none"/>
+    <path d="M160 144Q213 124 204 156Q199 184 154 184" stroke-width="6" stroke="#fff6dc" fill="none"/>
+    <path d="M32 135H174Q172 214 106 214Q37 214 32 135Z" fill="#fffbe6"/>
+    <ellipse cx="103" cy="134" rx="71" ry="18" fill="#ffae63"/>
+    <path d="M57 58Q39 79 60 96M94 32Q71 54 91 74Q100 86 92 97" stroke="#eba98b" stroke-width="9" fill="none"/>
+    <path d="M59 165Q86 196 135 185" stroke="#7cd3c7" stroke-width="10" fill="none"/>
+    <path d="M110 137L133 152V174" fill="none" stroke-width="3"/>
+    <rect x="121" y="170" width="24" height="26" rx="4" fill="#ff8fae" stroke-width="4"/>
+  </g>
+</svg>

@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="280" height="280" viewBox="0 0 280 280">
+  <title>스포츠 타월</title>
+  <ellipse cx="140" cy="230" rx="109" ry="12" fill="#c3dbd4"/>
+  <g stroke="#285763" stroke-width="6" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M34 103L80 53H233Q258 54 258 82V179L209 224H50Q18 222 18 187V130Q18 112 34 103Z" fill="#60d9cc"/>
+    <path d="M23 119Q29 97 53 97H212L251 62M212 97V220" stroke="#285763" fill="none"/>
+    <path d="M195 223H54Q19 223 19 193V178Q19 150 51 150H176Q201 151 201 180Q202 205 175 205H54" fill="#cff7ed"/>
+    <path d="M61 176H164" stroke="#89daca" stroke-width="9"/>
+    <path d="M89 98H147L192 53H130Z" fill="#fff3d0" stroke-width="4"/>
+    <path d="M89 98H148V219L131 212L117 220L103 212L89 218Z" fill="#ffb451" stroke-width="5"/>
+    <path d="M102 119H135M102 130H135M102 190H135M102 202H135" stroke="#fff8e3" stroke-width="5"/>
+    <path d="M46 116H64M230 115V169" stroke="#bffff1" stroke-width="9"/>
+    <path d="M49 29L54 46L70 51L54 56L49 74L44 56L27 51L44 46Z" fill="#ffa94d" stroke="none"/>
+  </g>
+</svg>

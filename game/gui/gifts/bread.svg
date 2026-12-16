@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="280" height="280" viewBox="0 0 280 280">
+  <title>소금빵</title>
+  <ellipse cx="140" cy="231" rx="112" ry="12" fill="#e6c0ab"/>
+  <g stroke="#793e2a" stroke-width="6" stroke-linejoin="round" stroke-linecap="round">
+    <path fill="#eda042" d="M60 104Q46 85 18 130Q8 146 26 181Q41 213 71 197L202 199Q227 215 247 185Q277 149 250 120Q226 93 212 104Z"/>
+    <path fill="#ffb951" d="M54 209Q23 166 48 114Q71 55 118 71L178 69Q226 55 237 120Q246 172 217 205Q205 218 178 201L81 200Q64 219 54 209Z"/>
+    <path fill="#ffe2a0" stroke="none" d="M57 197Q21 141 76 89Q46 132 79 190Z M222 88Q246 132 219 183L200 182Z"/>
+    <path fill="#ee8b37" d="M110 216Q83 200 79 133Q76 48 144 50Q213 46 203 137Q193 212 165 219Q131 230 110 216Z"/>
+    <path fill="#ffbd5d" stroke="none" d="M86 144Q71 58 146 54Q198 49 201 109Q197 164 148 176Q100 181 86 144Z"/>
+    <path fill="none" stroke="#ffe9bc" stroke-width="11" d="M95 114Q103 76 137 69M65 110L57 124"/>
+    <path fill="none" stroke="#fffbee" stroke-width="8" d="M136 107L140 110M166 84L170 81M112 140L115 136M170 143L175 147M81 157L84 154M207 123L211 125"/>
+    <path fill="#efa337" stroke="none" d="M57 32L62 49L77 54L62 58L57 75L52 58L35 54L52 49Z"/>
+  </g>
+</svg>

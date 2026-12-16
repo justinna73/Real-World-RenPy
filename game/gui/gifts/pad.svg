@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="280" height="280" viewBox="0 0 280 280">
+  <title>무선 게임패드</title>
+  <ellipse cx="140" cy="244" rx="109" ry="12" fill="#b8ccdd"/>
+  <g stroke="#293759" stroke-width="6" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M72 84Q103 75 118 97H161Q181 74 209 85Q237 91 245 128L262 197Q266 234 240 237Q216 243 184 193H96Q66 243 37 236Q13 230 17 197L37 115Q47 91 72 84Z" fill="#63b4bd"/>
+    <path d="M72 68Q103 59 118 81H161Q181 58 209 69Q237 75 245 112L262 181Q266 218 240 221Q216 227 184 177H96Q66 227 37 220Q13 214 17 181L37 99Q47 75 72 68Z" fill="#a9f1dc"/>
+    <path d="M53 111H68V96H87V111H102V131H87V146H68V131H53Z" fill="#495681" stroke-width="4"/>
+    <circle cx="203" cy="105" r="10" fill="#fb667e" stroke-width="4"/>
+    <circle cx="220" cy="123" r="10" fill="#ffd354" stroke-width="4"/>
+    <circle cx="184" cy="123" r="10" fill="#708fee" stroke-width="4"/>
+    <circle cx="203" cy="141" r="10" fill="#bf80e4" stroke-width="4"/>
+    <circle cx="116" cy="151" r="15" fill="#506284"/>
+    <circle cx="161" cy="151" r="15" fill="#506284"/>
+    <rect x="120" y="100" width="38" height="15" rx="7" fill="#fffceb" stroke-width="4"/>
+    <path d="M109 35Q139 11 171 35M121 53Q139 41 158 53" stroke="#4f79ce" stroke-width="9" fill="none"/>
+  </g>
+</svg>

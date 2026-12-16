@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="284" height="336" viewBox="0 0 284 336">
+  <title>학생증</title>
+  <rect x="2" y="10" width="280" height="325" rx="35" fill="#abcdfc"/>
+  <rect x="2" y="2" width="280" height="326" rx="35" fill="#e0eeff" stroke="#abcdfc" stroke-width="3"/>
+  <circle cx="141" cy="138" r="109" fill="#fff" opacity=".6"/>
+  <ellipse cx="146" cy="236" rx="82" ry="11" fill="#abcdfc"/>
+  <path d="M43 39L47 53L60 57L47 62L43 75L39 62L26 57L39 53ZM238 185L244 198L256 203L244 207L238 220L234 207L220 203L234 198Z" fill="#6c9be0"/>
+  <circle cx="232" cy="41" r="7" fill="#fff"/>
+  <g stroke="#344978" stroke-width="6" stroke-linejoin="round" stroke-linecap="round">
+    <g transform="rotate(-8 143 145)">
+    <rect x="32" y="76" width="220" height="154" rx="22" fill="#8198d6"/>
+    <rect x="30" y="68" width="220" height="151" rx="21" fill="#fffcee"/>
+    <path d="M30 112V90Q30 68 52 68H228Q250 68 250 90V112Z" fill="#5684ca"/>
+    <rect x="105" y="51" width="70" height="39" rx="14" fill="#7791bc"/>
+    <path d="M130 23V64H151V23" fill="#ffbd63"/>
+    <rect x="46" y="125" width="79" height="78" rx="14" fill="#bfdff8" stroke="none"/>
+    <circle cx="85" cy="150" r="17" fill="#4b6faf" stroke="none"/>
+    <path fill="#4b6faf" stroke="none" d="M55 200Q55 170 85 170Q115 170 115 200Z"/>
+    <path d="M146 136H217M146 158H211M146 180H186" stroke="#7b9ad2" stroke-width="8"/>
+    <path fill="#ffbb44" stroke-width="4" d="M222 159L232 176L250 179L237 193L238 211L221 202L204 210L207 191L194 178L213 175Z"/>
+    </g>
+  </g>
+</svg>
